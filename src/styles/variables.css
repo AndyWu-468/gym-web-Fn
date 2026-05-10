@@ -1,0 +1,14 @@
+:root {
+  --color-primary: #1989fa;
+  --color-success: #07c160;
+  --color-warning: #ff976a;
+  --color-danger: #ee0a24;
+  --color-bg: #f7f8fa;
+  --color-text: #323233;
+  --color-text-secondary: #969799;
+  --color-border: #ebedf0;
+
+  --tabbar-height: 50px;
+  --header-height: 46px;
+  --safe-area-bottom: env(safe-area-inset-bottom, 0px);
+}
